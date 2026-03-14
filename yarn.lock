@@ -2539,6 +2539,11 @@ event-target-shim@^5.0.0:
   resolved "https://registry.yarnpkg.com/event-target-shim/-/event-target-shim-5.0.1.tgz#5d4d3ebdf9583d63a5333ce2deb7480ab2b05789"
   integrity sha512-i/2XbnSz/uxRCU6+NdVJgKWDTM427+MqYbkQzD321DuCQJUqOuJKIA0IM2+W2xtYHdKOmZ4dR6fExsd4SXL+WQ==
 
+expo-application@~55.0.9:
+  version "55.0.9"
+  resolved "https://registry.yarnpkg.com/expo-application/-/expo-application-55.0.9.tgz#ed5c8755014f94114d98222b8ba3a1b31b0134e8"
+  integrity sha512-jXTaLKdW4cvGSUjF2UQed9ao4P/7TsEo/To7TjxM+jNa74xCSUCBSTxdQftm6hZWRzXG8KT7rSoQDEL51neh1w==
+
 expo-asset@~55.0.8:
   version "55.0.8"
   resolved "https://registry.yarnpkg.com/expo-asset/-/expo-asset-55.0.8.tgz#17622c3b19a4ab51a962608492b935f8c8637bb1"
@@ -2547,6 +2552,18 @@ expo-asset@~55.0.8:
     "@expo/image-utils" "^0.8.12"
     expo-constants "~55.0.7"
 
+expo-auth-session@~55.0.8:
+  version "55.0.8"
+  resolved "https://registry.yarnpkg.com/expo-auth-session/-/expo-auth-session-55.0.8.tgz#fcad13da090efe2377479a9400b0bc82ac9db7c1"
+  integrity sha512-mOcsdZTHp0ukFXE+J810wlxerMhzxpirRRbLNhLPgp8LIRF/kfm4UAjRd3cebER3iK5mopfWF+RX6FoUyf06Pw==
+  dependencies:
+    expo-application "~55.0.9"
+    expo-constants "~55.0.7"
+    expo-crypto "~55.0.9"
+    expo-linking "~55.0.7"
+    expo-web-browser "~55.0.9"
+    invariant "^2.2.4"
+
 expo-constants@~55.0.7:
   version "55.0.7"
   resolved "https://registry.yarnpkg.com/expo-constants/-/expo-constants-55.0.7.tgz#c9fcb4b2f2a6eb06a760bdd4f4425ba8f3f937b9"
@@ -2554,6 +2571,11 @@ expo-constants@~55.0.7:
   dependencies:
     "@expo/config" "~55.0.8"
     "@expo/env" "~2.1.1"
+
+expo-crypto@~55.0.9:
+  version "55.0.9"
+  resolved "https://registry.yarnpkg.com/expo-crypto/-/expo-crypto-55.0.9.tgz#bab058ffa7c7ffd2c04fd2257a6a77882a5d4625"
+  integrity sha512-hYiZYRPMXGQXSgKjp/m84l/6Uq8mTeMts1C7bFZXN5M5TUOiRhrLeqMSYZFXrAlkFpXeO46V+Ts1CFauMBLuCw==
 
 expo-device@~55.0.9:
   version "55.0.9"
